@@ -1,5 +1,6 @@
 ﻿"use client";
 import { motion } from "framer-motion";
+import CinematicBottle from "./CinematicBottle";
 import { Leaf, Truck, Banknote } from "lucide-react";
 import { content } from "@/data/content";
 
@@ -24,11 +25,7 @@ export default function Hero() {
         transition={{ duration: 0.7 }}
         className="md:col-start-2 md:row-start-1 md:row-span-2 md:self-center"
       >
-        <img
-          src={p.image}
-          alt={p.name}
-          className="w-full max-w-md mx-auto aspect-square object-cover rounded-[2rem] shadow-2xl"
-        />
+        <CinematicBottle name={p.name} transparent={true} />
       </motion.div>
 
       <motion.div
@@ -65,3 +62,5 @@ export default function Hero() {
     </section>
   );
 }
+
+

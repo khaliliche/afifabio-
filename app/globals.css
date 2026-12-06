@@ -17,3 +17,21 @@ body {
 @media (max-width: 640px) {
   html { font-size: 14px; }
 }
+
+/* Premium experience */
+
+::selection {
+  background: #E8A33D;
+  color: #3A4010;
+}
+
+#offers {
+  scroll-margin-top: 100px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}
+
