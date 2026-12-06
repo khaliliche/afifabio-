@@ -1,6 +1,6 @@
 ﻿"use client";
 import { motion } from "framer-motion";
-import { Star, Leaf, Truck, Banknote } from "lucide-react";
+import { Leaf, Truck, Banknote } from "lucide-react";
 import { content } from "@/data/content";
 
 const icons = [Leaf, Banknote, Truck];
@@ -8,20 +8,14 @@ const icons = [Leaf, Banknote, Truck];
 export default function Hero() {
   const p = content.product;
   return (
-    <section className="mx-auto max-w-6xl px-4 py-8 md:py-16 grid gap-y-5 md:gap-x-10 md:grid-cols-2">
+    <section className="mx-auto max-w-6xl px-4 pt-3 pb-8 md:pt-8 md:pb-16 grid gap-y-5 md:gap-x-10 md:grid-cols-2">
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
         className="md:col-start-1 md:row-start-1 md:self-end"
       >
-        <div className="flex items-center gap-1 text-gold">
-          {[...Array(5)].map((_, i) => (
-            <Star key={i} size={18} fill="currentColor" />
-          ))}
-          <span className="text-olive text-sm font-semibold mr-2">5.0</span>
-        </div>
-        <h1 className="mt-3 text-4xl md:text-5xl font-extrabold leading-tight">{p.headline}</h1>
+        <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">{p.headline}</h1>
       </motion.div>
 
       <motion.div

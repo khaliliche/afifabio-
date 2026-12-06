@@ -2,11 +2,11 @@
 import { motion } from "framer-motion";
 import Icon from "./Icon";
 
-const left = [
+const first = [
   { icon: "Leaf", title: "تركيبة طبيعية", text: "مكونات نباتية مختارة بعناية" },
   { icon: "Droplets", title: "سريع الامتصاص", text: "خفيف على الجلد وما كيخلي أثر" },
 ];
-const right = [
+const second = [
   { icon: "Sun", title: "إحساس بالدفء", text: "دفء مريح كيعاونك فالبرد" },
   { icon: "Hand", title: "سهل الاستعمال", text: "فلاكون بومبة عملي، مساج بسيط كل ليلة" },
 ];
@@ -37,9 +37,9 @@ export default function Benefits() {
       <h2 className="text-center text-3xl md:text-4xl font-extrabold">علاش تختار Afifa Bio؟</h2>
       <p className="text-center mt-2 opacity-70">عناية طبيعية بلمسة دافئة</p>
 
-      <div className="mt-12 grid gap-4 md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-8">
-        <div className="space-y-4 md:order-1">
-          {left.map((b) => (
+      <div className="mt-12 grid gap-6 md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-8">
+        <div className="space-y-4">
+          {first.map((b) => (
             <Item key={b.title} {...b} />
           ))}
         </div>
@@ -49,7 +49,7 @@ export default function Benefits() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="relative order-first md:order-2 mx-auto w-full max-w-sm md:w-80 mb-4 md:mb-0"
+          className="relative mx-auto my-3 md:my-0 w-[85%] max-w-sm md:w-80"
         >
           <div className="absolute -inset-3 rounded-[2.5rem] bg-sage rotate-3" />
           <div className="absolute -inset-3 rounded-[2.5rem] border-2 border-gold/60 -rotate-2" />
@@ -60,8 +60,8 @@ export default function Benefits() {
           />
         </motion.div>
 
-        <div className="space-y-4 md:order-3">
-          {right.map((b) => (
+        <div className="space-y-4">
+          {second.map((b) => (
             <Item key={b.title} {...b} />
           ))}
         </div>

@@ -4,8 +4,8 @@ import Hero from "@/components/Hero";
 import Problem from "@/components/Problem";
 import Offers from "@/components/Offers";
 import Benefits from "@/components/Benefits";
+import Ingredients from "@/components/Ingredients";
 import HowTo from "@/components/HowTo";
-import Testimonials from "@/components/Testimonials";
 import OrderForm from "@/components/OrderForm";
 import Guarantees from "@/components/Guarantees";
 import Faq from "@/components/Faq";
@@ -25,8 +25,8 @@ export default function Home() {
         <Problem />
         <Offers />
         <Benefits />
+        <Ingredients />
         <HowTo />
-        <Testimonials />
         <OrderForm />
         <Guarantees />
         <Faq />
@@ -38,3 +38,4 @@ export default function Home() {
     </OrderProvider>
   );
 }
+

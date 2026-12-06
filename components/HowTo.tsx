@@ -1,7 +1,9 @@
-﻿const steps = [
+﻿import { usage } from "@/data/usage";
+
+const steps = [
   { img: "/images/step-1.png", title: "ضع كمية مناسبة", text: "من زيت عفيفة على المنطقة المطلوبة" },
   { img: "/images/step-2.png", title: "دلك بلطف", text: "بحركات دائرية حتى يمتص الزيت" },
-  { img: "/images/step-3.png", title: "استعمل مرتين يومياً", text: "لأفضل النتائج" },
+  { img: "/images/step-3.png", title: usage.stepTitle, text: usage.stepText },
 ];
 
 export default function HowTo() {
