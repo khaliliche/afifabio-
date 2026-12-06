@@ -82,10 +82,10 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 border-t border-cream/15 pt-6 text-center text-xs opacity-70 space-y-2">
-          <p>هاد المنتوج للاستعمال الخارجي فقط، ولا يعوض استشارة الطبيب. يُنصح بتجربة كمية صغيرة فالأول.</p>
           <p>© 2026 Afifa Bio. جميع الحقوق محفوظة.</p>
         </div>
       </div>
     </footer>
   );
 }
+
