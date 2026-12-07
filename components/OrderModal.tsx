@@ -15,7 +15,7 @@ function validate(f: Form): Errors {
   const e: Errors = {};
   if (f.name.trim().length < 3) e.name = "كتب الاسم الكامل";
   if (!phoneOk(f.phone)) e.phone = "الرقم خاصو يبدا ب 06 أو 07 (10 أرقام)";
-  if (!f.city) e.city = "اختار المدينة";
+  if (f.city.trim().length < 2) e.city = "كتب اسم المدينة";
   if (f.address.trim().length < 6) e.address = "كتب العنوان بالتفصيل";
   return e;
 }
@@ -199,12 +199,7 @@ export default function OrderModal() {
                     <Err k="phone" />
                   </div>
                   <div>
-                    <select className={cls("city")} {...bind("city")}>
-                      <option value="" disabled>اختار المدينة</option>
-                      {content.cities.map((c) => (
-                        <option key={c}>{c}</option>
-                      ))}
-                    </select>
+                    <input className={cls("city")} placeholder="المدينة" autoComplete="address-level2" {...bind("city")} />
                     <Err k="city" />
                   </div>
                   <div>

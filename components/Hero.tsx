@@ -1,7 +1,7 @@
 ﻿"use client";
 import { motion } from "framer-motion";
 import CinematicBottle from "./CinematicBottle";
-import { Leaf, Truck, Banknote } from "lucide-react";
+import { Leaf, Truck, Banknote, ArrowLeft } from "lucide-react";
 import { content } from "@/data/content";
 
 const icons = [Leaf, Banknote, Truck];
@@ -52,12 +52,27 @@ export default function Hero() {
           })}
         </div>
 
-        <a
-          href="#offers"
-          className="mt-8 inline-block rounded-full bg-gold text-olive px-10 py-4 text-lg font-extrabold shadow-lg hover:scale-105 transition"
-        >
-          اطلب دابا
-        </a>
+        <div className="relative mx-auto mt-8 w-fit md:mx-0">
+          <motion.span
+            aria-hidden="true"
+            className="absolute inset-0 rounded-full bg-gold/60 motion-reduce:hidden"
+            animate={{ scale: [1, 1.25], opacity: [0.55, 0] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: "easeOut" }}
+          />
+          <a
+            href="#offers"
+            className="relative flex items-center gap-3 overflow-hidden rounded-full bg-gradient-to-b from-[#F5BE5C] to-gold px-12 py-5 text-xl font-extrabold text-olive shadow-[0_14px_34px_rgba(232,163,61,0.6)] ring-2 ring-white/60 transition hover:scale-105 active:scale-95"
+          >
+            <motion.span
+              aria-hidden="true"
+              className="absolute inset-y-0 -left-1/3 w-1/3 -skew-x-12 bg-white/50 blur-sm motion-reduce:hidden"
+              animate={{ x: ["0%", "450%"] }}
+              transition={{ duration: 1.4, repeat: Infinity, repeatDelay: 2.2, ease: "easeInOut" }}
+            />
+            <span className="relative">اطلب دابا</span>
+            <ArrowLeft size={22} strokeWidth={3} className="relative" />
+          </a>
+        </div>
       </motion.div>
     </section>
   );

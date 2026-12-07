@@ -7,6 +7,7 @@ import Offers from "@/components/Offers";
 import Benefits from "@/components/Benefits";
 import Ingredients from "@/components/Ingredients";
 import HowTo from "@/components/HowTo";
+import UsageAreas from "@/components/UsageAreas";
 import NightRitual from "@/components/NightRitual";
 import PremiumTransition from "@/components/PremiumTransition";
 
@@ -28,6 +29,7 @@ export default function Home() {
         <div id="cinematic-hero"><Hero /></div>
         <Problem />
         <Offers />
+        <UsageAreas />
         <Benefits />
         <div id="cinematic-ingredients"><Ingredients /></div>
         

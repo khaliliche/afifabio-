@@ -43,19 +43,25 @@ export default function PremiumTransition() {
           عناية طبيعية، وروتين يومي بسيط.
         </p>
 
-        <motion.a
-          href="#offers"
-          className="mx-auto mt-6 grid h-12 w-12 place-items-center rounded-full bg-gold text-olive shadow-lg"
-          aria-label="شوف العروض"
-          animate={reduced ? undefined : { y: [0, 7, 0] }}
-          transition={{
-            duration: 2,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-        >
-          <ArrowDown size={22} className="rotate-180" />
-        </motion.a>
+        <div className="relative mx-auto mt-8 h-16 w-16">
+          {!reduced && (
+            <motion.span
+              aria-hidden="true"
+              className="absolute inset-0 rounded-full bg-gold/50"
+              animate={{ scale: [1, 1.9], opacity: [0.6, 0] }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: "easeOut" }}
+            />
+          )}
+          <motion.a
+            href="#offers"
+            aria-label="شوف العروض"
+            className="relative grid h-16 w-16 place-items-center rounded-full bg-olive text-gold shadow-[0_12px_30px_rgba(58,64,16,0.45)] ring-4 ring-gold/70 transition hover:scale-110"
+            animate={reduced ? undefined : { y: [0, -8, 0] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+          >
+            <ArrowDown size={30} strokeWidth={3} className="rotate-180" />
+          </motion.a>
+        </div>
 
       </motion.div>
     </section>

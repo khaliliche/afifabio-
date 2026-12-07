@@ -15,12 +15,7 @@ export default function OrderForm() {
       <form onSubmit={(e) => e.preventDefault()} className="mt-8 rounded-3xl bg-white p-6 md:p-8 shadow-xl space-y-4">
         <input className={field} placeholder="الاسم الكامل" />
         <input className={field} placeholder="رقم الهاتف (06 / 07)" inputMode="tel" />
-        <select className={field} defaultValue="">
-          <option value="" disabled>اختار المدينة</option>
-          {content.cities.map((c) => (
-            <option key={c}>{c}</option>
-          ))}
-        </select>
+        <input className={field} placeholder="المدينة" autoComplete="address-level2" />
         <input className={field} placeholder="العنوان" />
 
         <div className="grid grid-cols-3 gap-2">

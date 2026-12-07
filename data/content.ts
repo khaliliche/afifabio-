@@ -11,9 +11,9 @@ export const content = {
   },
   badges: ["100% طبيعي", "الدفع عند الاستلام", "توصيل 24-48 ساعة"],
   packs: [
-    { id: 1, image: "/images/pack-1.png", label: "فلاكون واحد", qty: 1, price: 199, old: 249, badge: "", featured: false, perks: ["توصيل مجاني", "الدفع عند الاستلام"] },
-    { id: 2, image: "/images/pack-2.png", label: "فلاكونين", qty: 2, price: 349, old: 498, badge: "الأكثر طلباً", featured: true, perks: ["توصيل مجاني", "الدفع عند الاستلام", "كفاية لشهر كامل"] },
-    { id: 3, image: "/images/pack-3.png", label: "3 فلاكونات", qty: 3, price: 479, old: 747, badge: "أفضل سعر", featured: false, perks: ["توصيل مجاني", "الدفع عند الاستلام", "مثالي للعائلة"] },
+    { id: 1, image: "/images/pack-1.png", label: "1 فلاكون", qty: 1, price: 199, old: 249, badge: "", featured: false, perks: ["توصيل مجاني", "الدفع عند الاستلام"] },
+    { id: 2, image: "/images/pack-2.png", label: "2 فلاكون", qty: 2, price: 349, old: 498, badge: "الأكثر طلباً", featured: true, perks: ["توصيل مجاني", "الدفع عند الاستلام", "كفاية لشهر كامل"] },
+    { id: 3, image: "/images/pack-3.png", label: "3 فلاكون", qty: 3, price: 479, old: 747, badge: "أفضل سعر", featured: false, perks: ["توصيل مجاني", "الدفع عند الاستلام", "مثالي للعائلة"] },
   ],
   benefits: [
     { icon: "Leaf", title: "تركيبة طبيعية", text: "مكونات طبيعية مختارة بعناية" },
